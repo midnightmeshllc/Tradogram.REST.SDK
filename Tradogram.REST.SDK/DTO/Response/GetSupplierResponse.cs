@@ -64,6 +64,7 @@ namespace Tradogram.REST.SDK.DTO.Response
         public string Branch { get; set; } = string.Empty;
         public string CreatedDate { get; set; } = string.Empty;
         public string ModifiedDate { get; set; } = string.Empty;
+        public bool IsActive { get; set; } = false;
     }
 
     public class SupplierCategory : LineItemCategory
