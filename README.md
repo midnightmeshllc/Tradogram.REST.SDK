@@ -1,7 +1,7 @@
 # Tradogram.REST.SDK
 
 ## Overview
-**Tradogram.REST.SDK** is a .NET 8 library that uses `Flurl` to provide a strongly-typed interface for integrating with the Tradogram REST API. The current iteration of this library aligns with Changelog #50 of the [Tradogram API docs](https://cdn.prod.website-files.com/622af601345345d5eca9ca51/691e167b53a4cacfc62bc7d4_783ef185377b9a6a691075480c33dafd_Tradogram-API-Doc-V1.0.4-2025-03-04.pdf). 
+**Tradogram.REST.SDK** is a .NET 8 library that uses `Flurl` to provide a strongly-typed interface for integrating with the Tradogram REST API. The current iteration of this library aligns with Changelog #50 of the [Tradogram API docs](https://support.tradogram.com/resources/knowledge-base/user-guides). 
 
 ## Features
 
@@ -12,7 +12,7 @@
 - **Logging**: Integrated logging for diagnostics and debugging using Serilog 4.3.0+.
 
 ## Disclaimer
-This package is still in development and testing. For any issues encountered, please file an Issue.
+For any issues encountered, please file an Issue.
 
 ### Prerequisites
 - Tradogram API access (developer token)
