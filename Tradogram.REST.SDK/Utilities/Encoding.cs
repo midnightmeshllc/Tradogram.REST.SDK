@@ -1,5 +1,4 @@
-﻿using Microsoft.Extensions.Configuration;
-
+﻿
 namespace Tradogram.REST.SDK.Utilities
 {
     public class Encoding()
