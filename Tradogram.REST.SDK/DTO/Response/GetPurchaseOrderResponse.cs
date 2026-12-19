@@ -10,6 +10,7 @@ namespace Tradogram.REST.SDK.DTO.Response
     public class PurchaseOrder
     {
         public string POCode { get; set; } = string.Empty;
+        public int POVersion { get; set; } = 0;
         public string POName { get; set; } = string.Empty;
         public string PONumber { get; set; } = string.Empty;
         public string POStatus { get; set; } = string.Empty;

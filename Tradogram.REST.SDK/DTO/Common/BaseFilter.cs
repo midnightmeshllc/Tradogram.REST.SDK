@@ -4,6 +4,10 @@ namespace Tradogram.REST.SDK.DTO.Common
 {
     public class BaseFilter
     {
+        /// <summary>
+        /// Controls whether or not to apply the filter criteria. If set to true, the filter criteria will be applied; if false, the filter criteria will be ignored and all items will be returned. Default value is false.
+        /// </summary>
+        public required bool IsEnabled { get; set; } = false;
         public string? CreatedDateStart { get; set; }
         public string? CreatedDateEnd { get; set; }
         public string? ModifiedDateStart { get; set; }
