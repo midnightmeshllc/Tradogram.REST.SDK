@@ -92,8 +92,10 @@ namespace Tradogram.REST.SDK.DTO.Request
 
     public class UpdateSupplierContact : CreateSupplierContact
     {
-        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
-        ///<summary>This is optional unless you are trying to update an existing contact.Excluding this field from your post request will make Tradogram create a whole new contact.</summary>
-        public string SupplierContactCode { get; set; } = string.Empty;
+        ///<summary>
+        ///This is optional unless you are trying to update an existing contact. Excluding this field from your post request will make Tradogram create a whole new contact.
+        ///Default setup wtihin this SDK is, if you do not explicitly pass a valid SupplierContactCode, it will be null and Tradogram will create a new contact.
+        /// </summary>
+        public string? SupplierContactCode { get; set; } = null;
     }
 }
