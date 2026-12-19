@@ -3,10 +3,6 @@ namespace Tradogram.REST.SDK.DTO.Common
 {
     public class ExpenseFilter : BaseFilter
     {
-        /// <summary>
-        /// Controls whether or not to apply the filter criteria. If set to true, the filter criteria will be applied; if false, the filter criteria will be ignored and all items will be returned. Default value is false.
-        /// </summary>
-        public bool IsEnabled { get; set; } = false;
 
         /// <summary>
         /// Defaults to all possible statuses except "Rejected". Possible values are "Pending Approval", "Fully Received", or "Closed". 
