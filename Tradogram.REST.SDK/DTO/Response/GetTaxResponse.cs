@@ -1,6 +1,8 @@
-﻿namespace Tradogram.REST.SDK.DTO.Response
+﻿using Tradogram.REST.SDK.DTO.Common;
+
+namespace Tradogram.REST.SDK.DTO.Response
 {
-    public class GetTaxResponse
+    public class GetTaxResponse : PaginatedResponse
     {
         public List<Tax> Taxes { get; set; } = new List<Tax>();
     }

@@ -1,6 +1,8 @@
-﻿namespace Tradogram.REST.SDK.DTO.Response
+﻿using Tradogram.REST.SDK.DTO.Common;
+
+namespace Tradogram.REST.SDK.DTO.Response
 {
-    public class GetDepartmentResponse
+    public class GetDepartmentResponse : PaginatedResponse
     {
         public List<Department> Departments { get; set; } = new List<Department>();
     }

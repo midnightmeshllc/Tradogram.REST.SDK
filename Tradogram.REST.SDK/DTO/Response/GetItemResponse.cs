@@ -2,7 +2,7 @@
 
 namespace Tradogram.REST.SDK.DTO.Response
 {
-    public class GetItemResponse
+    public class GetItemResponse : PaginatedResponse
     {
         public List<Item> Items { get; set; } = new List<Item>();
     }

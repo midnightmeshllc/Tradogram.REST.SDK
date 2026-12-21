@@ -1,6 +1,8 @@
-﻿namespace Tradogram.REST.SDK.DTO.Response
+﻿using Tradogram.REST.SDK.DTO.Common;
+
+namespace Tradogram.REST.SDK.DTO.Response
 {
-    public class GetUomResponse
+    public class GetUomResponse : PaginatedResponse
     {
         public List<Unit> Units { get; set; } = new List<Unit>();
     }
