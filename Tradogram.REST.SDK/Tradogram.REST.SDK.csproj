@@ -11,18 +11,20 @@
 	<Authors>midnightmeshllc</Authors>
 	<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 	<Copyright>Copyright (c) MidnightMeshLLC 2025</Copyright>
-	<IncludeSymbols>False</IncludeSymbols>
+	<IncludeSymbols>True</IncludeSymbols>
 	<Description>A strongly-typed wrapper for Tradogram's REST API.</Description>
 	<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
-	<PackageIcon>midnightmesh-logo.png</PackageIcon>
+	<PackageIcon>logo_white_sml.png</PackageIcon>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
+	<RepositoryUrl>https://github.com/midnightmeshllc/Tradogram.REST.SDK</RepositoryUrl>
+	<SymbolPackageFormat>snupkg</SymbolPackageFormat>
   </PropertyGroup>
 	<ItemGroup>
 		<None Include="..\LICENSE.txt">
 			<Pack>True</Pack>
 			<PackagePath>\</PackagePath>
 		</None>
-		<None Include="..\Public\midnightmesh-logo.png" Link="midnightmesh-logo.png">
+		<None Include="..\Public\logo_white_sml.png" Link="midnightmesh-logo.png">
 			<Pack>True</Pack>
 			<PackagePath>\</PackagePath>
 		</None>
