@@ -1,6 +1,8 @@
-﻿namespace Tradogram.REST.SDK.DTO.Response
+﻿using Tradogram.REST.SDK.DTO.Common;
+
+namespace Tradogram.REST.SDK.DTO.Response
 {
-    public class GetBranchResponse
+    public class GetBranchResponse : PaginatedResponse
     {
         public List<Branch> Branches { get; set; } = new List<Branch>();
     }

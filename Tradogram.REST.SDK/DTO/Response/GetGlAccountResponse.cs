@@ -1,6 +1,8 @@
-﻿namespace Tradogram.REST.SDK.DTO.Response
+﻿using Tradogram.REST.SDK.DTO.Common;
+
+namespace Tradogram.REST.SDK.DTO.Response
 {
-    public class GetGlAccountResponse
+    public class GetGlAccountResponse : PaginatedResponse
     {
         public List<GlAccount> GlAccounts { get; set; } = new List<GlAccount>();
     }
